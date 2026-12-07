@@ -1,1 +1,4 @@
 Hyrule-Memorium/PROMPTS.txt
+.env
+.env.dev
+.env*
