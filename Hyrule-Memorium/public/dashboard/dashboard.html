@@ -143,6 +143,7 @@
                 nomes.push(usuarios[i].nome);
                 quantidade.push(Number(usuarios[i].quantidade));
             }
+            // gráfico de barras (métrica dos jogos)
             new Chart(document.getElementById("grafico_usuarios"), {
         type: "bar",
         data: {
